@@ -1,7 +1,7 @@
 {
-  "last_updated_iso": "2026-12-02T00:53:26+09:00",
-  "last_updated_jst": "2026-12-02 00:53:26 JST",
+  "last_updated_iso": "2026-12-03T06:31:44+09:00",
+  "last_updated_jst": "2026-12-03 06:31:44 JST",
   "source": "github-actions",
-  "git_sha": "b7d59f8",
+  "git_sha": "d25d1f8",
   "note": "vacancy/price crawl finished"
 }
